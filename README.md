@@ -1,3 +1,5 @@
+> **Archived 2026-12-02.** Not used since Andras moved to T3 Code. Agent Profiles' menu bar now shows the limits and cache timers. Kept for history.
+
 # quota-band
 
 A Claude Code mod that keeps your plan's usage in view: one line above the prompt with the 5-hour and weekly windows, the context window, the prompt cache's time left and what the context adds to each turn's cost.
